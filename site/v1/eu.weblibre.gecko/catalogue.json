@@ -1,10 +1,10 @@
 {
   "payloadType": "application/vnd.weblibre.update-catalogue.v1+json",
-  "payload": "eyJzY2hlbWFWZXJzaW9uIjoxLCJzY29wZSI6eyJwYWNrYWdlSWQiOiJldS53ZWJsaWJyZS5nZWNrbyJ9LCJyZXZpc2lvbiI6NywiaXNzdWVkQXQiOiIyMDI2LTEyLTI1VDIyOjUxOjIzWiIsImV4cGlyZXNBdCI6IjIwMjctMDEtMjRUMjI6NTE6MjNaIiwicmVsZWFzZXMiOltdLCJhZHZpc29yaWVzIjpbXX0=",
+  "payload": "eyJzY2hlbWFWZXJzaW9uIjoxLCJzY29wZSI6eyJwYWNrYWdlSWQiOiJldS53ZWJsaWJyZS5nZWNrbyJ9LCJyZXZpc2lvbiI6OCwiaXNzdWVkQXQiOiIyMDI3LTAxLTAyVDAzOjI3OjM3WiIsImV4cGlyZXNBdCI6IjIwMjctMDItMDFUMDM6Mjc6MzdaIiwicmVsZWFzZXMiOltdLCJhZHZpc29yaWVzIjpbXX0=",
   "signatures": [
     {
       "keyid": "wl-meta-2026a",
-      "sig": "4eV38GQygdTibqiloBXu7WxRWKZZ3E86i67Ce5t2ISBSy96Ogs+CuKAmguWvb0F1l1iEcLVsViPyXus44LK2Aw=="
+      "sig": "H2XdNLZjJjMnJoPKhUifdm2fhMKVC2D0hiDdgLl6fAog6jgI2bKZOV8dKB+HZYDpEpFJxpXG4bIpX2UnoM7OBA=="
     }
   ]
 }
